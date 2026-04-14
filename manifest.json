@@ -1,0 +1,37 @@
+{
+  "name": "software-testing-report-reviewer",
+  "version": "2.0.0",
+  "description": "软件测试文档评审技能（检测报告8维度+测试用例7维度），适用于中正测评（沈阳）技术有限公司文档模板",
+  "author": "goodhal",
+  "license": "MIT",
+  "keywords": ["testing", "review", "quality-assurance", "report", "ISO17025", "中正测评"],
+  "entry": "skill.py",
+  "dependencies": [],
+  "config": {
+    "report_review_dimensions": [
+      "规范性",
+      "项目信息一致性",
+      "检测结果与结论一致性",
+      "需求数/用例数/缺陷数一致性",
+      "结果描述逻辑性",
+      "计算正确性",
+      "合规性",
+      "错别字与表述准确性"
+    ],
+    "testcase_review_dimensions": [
+      "需求覆盖性",
+      "用例完备性",
+      "可执行性",
+      "用例独立性",
+      "用例规范性",
+      "去重与冗余检测",
+      "错别字与表述准确性"
+    ],
+    "iso17025_exclusions": [
+      "7.8.3.1-b 符合性声明",
+      "7.8.3.1-c 测量不确定度",
+      "7.8.3.1-d 意见和解释",
+      "7.8.8 修改报告标识"
+    ]
+  }
+}
